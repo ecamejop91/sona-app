@@ -1,0 +1,76 @@
+{
+  "reportId": "demo-report-001",
+  "interviewId": "demo-interview-001",
+  "overallScore": 72,
+  "summary": {
+    "strength": "Clear communication of technical ownership and project impact.",
+    "improvement": "Reduce filler words and tighten answer openings."
+  },
+  "transcriptMarkup": [
+    {
+      "questionId": 1,
+      "text": "I led the backend migration for our student platform.",
+      "sentiment": "strong",
+      "note": "Strong ownership and clear responsibility."
+    },
+    {
+      "questionId": 2,
+      "text": "Um, so like, I basically worked on a few things here and there.",
+      "sentiment": "weak",
+      "note": "Vague and filler-heavy. No specific ownership or outcome."
+    }
+  ],
+  "ghostAnswer": {
+    "questionId": 2,
+    "original": "Um, so like, I basically worked on a few things here and there.",
+    "rewritten": "Situation: Our team needed to reduce page load time by 40%. Task: I was responsible for profiling and optimising the frontend bundle. Action: I identified three unused dependencies and introduced code splitting. Result: Load time dropped from 4.2s to 1.8s, improving user retention by 12%."
+  },
+  "fillerWordCounts": {
+    "um": 8,
+    "like": 5,
+    "you know": 2
+  },
+  "questionBreakdown": [
+    {
+      "questionId": 1,
+      "score": 80,
+      "feedback": "Strong introduction with clear motivation.",
+      "confidence": "high",
+      "structure": "good"
+    },
+    {
+      "questionId": 2,
+      "score": 55,
+      "feedback": "Answer lacked specifics and measurable outcomes.",
+      "confidence": "low",
+      "structure": "poor"
+    },
+    {
+      "questionId": 3,
+      "score": 75,
+      "feedback": "Good coverage of core concepts, but missed discussing trade-offs.",
+      "confidence": "medium",
+      "structure": "good"
+    },
+    {
+      "questionId": 4,
+      "score": 70,
+      "feedback": "Relevant example used, but resolution was unclear.",
+      "confidence": "medium",
+      "structure": "average"
+    },
+    {
+      "questionId": 5,
+      "score": 78,
+      "feedback": "Clear career vision with good alignment to the role.",
+      "confidence": "high",
+      "structure": "good"
+    }
+  ],
+  "actionPlan": [
+    "Tighten answer openings — avoid starting with 'Um' or 'So'.",
+    "Quantify project impact using numbers and percentages.",
+    "Reduce filler words: aim for under 3 per answer.",
+    "Use the STAR method for all behavioral questions."
+  ]
+}

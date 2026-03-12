@@ -1,0 +1,31 @@
+{
+  "interviewId": "demo-interview-001",
+  "role": "Software Engineer",
+  "questions": [
+    {
+      "id": 1,
+      "type": "behavioral",
+      "text": "Tell me about yourself and why you're interested in this role."
+    },
+    {
+      "id": 2,
+      "type": "resume",
+      "text": "Walk me through a project from your resume that you're most proud of."
+    },
+    {
+      "id": 3,
+      "type": "technical",
+      "text": "How would you design a scalable API for a real-time application?"
+    },
+    {
+      "id": 4,
+      "type": "follow-up",
+      "text": "What challenges did you face and how did you overcome them?"
+    },
+    {
+      "id": 5,
+      "type": "reflection",
+      "text": "Where do you see yourself in five years, and how does this role fit into that?"
+    }
+  ]
+}
